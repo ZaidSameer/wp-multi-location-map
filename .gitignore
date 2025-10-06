@@ -1,0 +1,3 @@
+# Ignore local tooling caches and generated file listings
+.fetch-client/
+php_files.txt
