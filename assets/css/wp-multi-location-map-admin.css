@@ -1,0 +1,46 @@
+/* Admin-specific styles for the plugin */
+.wplm-location {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    direction: ltr;
+    /* Add RTL support */
+}
+
+.wplm-map-preview {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+.wplm-location--active {
+    border-color: #007cba;
+    box-shadow: 0 0 0 1px #007cba;
+}
+
+.wplm-remove-location {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: #f0f0f0;
+    cursor: pointer;
+}
+
+.wplm-remove-location:hover,
+.wplm-remove-location:focus {
+    background: #dc3232;
+    color: #fff;
+}
+
+.wplm-popup-rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+.leaflet-popup-content {
+    font-family: inherit;
+}

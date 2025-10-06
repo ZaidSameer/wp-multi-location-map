@@ -1,0 +1,22 @@
+/* Public-facing styles for the plugin */
+.wp-multi-location-map,
+#wp-multi-location-map {
+    height: 500px;
+    direction: rtl;
+    /* Add RTL support */
+}
+
+.wplm-popup-rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+.leaflet-popup-content {
+    font-family: inherit;
+}
+
+.leaflet-container {
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.5;
+}
